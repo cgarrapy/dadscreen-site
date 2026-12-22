@@ -34,7 +34,7 @@
     <div class="pitch">
       <h1>A pause, not a lock.</h1>
       <p>dadscreen is an iPhone app for dads. Pick the part of the day you want back. When you open a distracting app then, you get a few good words and a choice.</p>
-      <p class="cta"><a class="btn" href="#try">Try the pause</a><span>Coming soon to iPhone</span></p>
+      <p class="cta"><a class="btn" href="#try">Try the pause</a></p>
     </div>
 
     <div class="demo" id="try">
@@ -78,7 +78,7 @@
 <main>
 <section class="reachfor">
   <div class="wrap">
-    <p class="big">Most of it isn’t scrolling. It’s the reach.</p>
+    <p class="big">Most of it isn’t scrolling.<br>It’s the reach.</p>
     <div class="cols">
       <p>You check one thing during bath. Two minutes. Then again on the stairs, and again while they’re finding pajamas. None of it feels like much, and none of it was really a decision.</p>
       <p>They track what’s in your hand when they walk in. dadscreen doesn’t lecture you about it. It catches the reach, for the hours you choose, and gives you a second to pick.</p>
@@ -91,7 +91,7 @@
     <h2>Start with one part of the day.</h2>
     <p class="lede">Bedtime is a good one. Tap to add or drop a window.</p>
     <div class="day" id="day" role="group" aria-label="Parts of the day">
-      <div class="track" aria-hidden="true"><i data-w="morning"></i><i data-w="after"></i><i data-w="dinner"></i><i data-w="bed"></i></div>
+      <div class="track" aria-hidden="true"><i data-w="morning"><svg viewBox="0 0 48 24"><path d="M0 24a24 24 0 0 1 48 0z"/></svg></i><i data-w="after"><svg viewBox="0 0 48 24"><path d="M0 24a24 24 0 0 1 48 0z"/></svg></i><i data-w="dinner"><svg viewBox="0 0 48 24"><path d="M0 24a24 24 0 0 1 48 0z"/></svg></i><i data-w="bed"><svg viewBox="0 0 48 24"><path d="M0 24a24 24 0 0 1 48 0z"/></svg></i></div>
       <div class="hours" aria-hidden="true"><span>6 AM</span><span>10</span><span>2 PM</span><span>6</span><span>10 PM</span></div>
       <div class="picks">
         <button type="button" data-w="morning" aria-pressed="false"><b>Morning</b>7:00–8:00</button>
@@ -102,18 +102,20 @@
       <p class="sum" id="sum" aria-live="polite">One hour a day with a pause in it. The other 23, your phone is just your phone.</p>
     </div>
     <ol class="steps">
-      <li><h3>Pick the apps</h3><p>The ones that eat the evening. Leave calls, texts and the camera alone.</p></li>
-      <li><h3>Reach like you always do</h3><p>Open one during your window and you get a line worth reading first. It takes a few seconds.</p></li>
-      <li><h3>Choose</h3><p>Put it down with one tap, or hold for three seconds and open it for a few minutes. Both are always there.</p></li>
+      <li><div class="pic apps" aria-hidden="true"><i></i><i class=on></i><i class=on></i><i></i><i></i><i class=on></i><i></i><i></i></div><h3>Pick the apps</h3><p>The ones that eat the evening. Leave calls, texts and the camera alone.</p></li>
+      <li><div class="pic wall" aria-hidden="true"><svg viewBox="0 0 48 24"><path d="M0 24a24 24 0 0 1 48 0z"/></svg><b>The evening is the one thing you own.</b></div><h3>Reach like you always do</h3><p>Open one during your window and you get a line worth reading first. It takes a few seconds.</p></li>
+      <li><div class="pic pick" aria-hidden="true"><i></i><b>Put it down</b></div><h3>Choose</h3><p>Put it down with one tap, or hold for three seconds and open it for a few minutes. Both are always there.</p></li>
     </ol>
   </div>
 </section>
 
 <section class="read" id="readings">
+  <div class="disc" aria-hidden="true"></div>
   <div class="wrap">
     <div class="intro">
       <h2>One page, every morning at seven.</h2>
       <p>A short reading about being a dad. Some of it starts with Marcus Aurelius or Seneca, some with an ordinary Tuesday. It takes about a minute, and it ends with one small thing to do.</p>
+      <p>Reach for your phone that night and the same line is waiting for you.</p>
       <div class="tabs" role="tablist" aria-label="Sample readings">
         <button role="tab" id="t0" aria-controls="page" aria-selected="true" type="button">On time</button>
         <button role="tab" id="t1" aria-controls="page" aria-selected="false" tabindex="-1" type="button">On mornings</button>
@@ -160,7 +162,8 @@
   <div class="set" aria-hidden="true"><div class="disc"></div><div class="slab"></div></div>
   <div class="wrap close">
     <h2>It’ll still be there at eight.</h2>
-    <p>Coming soon to iPhone. <a href="#try">Try the pause again</a></p>
+    <p>Coming soon to iPhone.</p>
+    <p><a class="btn" href="#try">Try the pause again</a></p>
   </div>
   <div class="wrap legal">
     <span>dadscreen is an independent app built by one person.</span>

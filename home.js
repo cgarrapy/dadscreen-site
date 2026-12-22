@@ -12,6 +12,7 @@
   };
   const show = (name) => {
     for (const s of phone.querySelectorAll('.scr')) s.hidden = !s.classList.contains(name);
+    phone.classList.toggle('flat', name === 'off');
     $('say').textContent = say[name];
     $('again').hidden = name === 'shield' || name === 'reach';
   };
