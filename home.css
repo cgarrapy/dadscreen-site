@@ -1,0 +1,168 @@
+/* dadscreen.app homepage. Colors and type come from the app (lib/theme.ts).
+   Everything is served from this site: no third-party fonts, scripts or trackers. */
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4.woff2) format("woff2");font-weight:200 900;font-display:swap}
+:root{
+  --night:#100E0B; --night2:#181512; --moon:#F2EFEA; --mist:#9D958D; --line:#39332F; --glow:#6D91CE;
+  --paper:#F4EFE6; --card:#FBF8F2; --ink:#1F1B16; --muted:#5E564E; --rule:#D6CCBD; --blue:#3A65AF;
+  --sans:Archivo,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+  --serif:"Source Serif 4",Georgia,serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:500 17px/1.55 var(--sans);overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:24px}
+h1,h2,h3{font-weight:600;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,54px)}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:3px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--glow);outline-offset:3px;border-radius:6px}
+[hidden]{display:none!important}
+
+/* Night: the reach */
+.hero{background:var(--night);color:var(--moon);overflow:clip}
+nav{display:flex;align-items:center;gap:32px;height:76px}
+.brand{display:flex;min-height:44px;align-items:center;gap:10px;font-weight:600;font-size:19px;letter-spacing:-.02em;text-decoration:none}
+.brand svg{width:26px;fill:currentColor}
+.links{display:flex;gap:28px;margin-left:auto}
+.links a{text-decoration:none;color:var(--mist);padding:12px 0}.links a:hover{color:var(--moon)}
+.soon{color:var(--moon);border:1px solid var(--line);border-radius:99px;padding:7px 16px;font-size:15px;white-space:nowrap}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.pitch{position:relative;z-index:1;padding-bottom:110px}
+h1{font-size:clamp(50px,7.1vw,96px);line-height:.96;letter-spacing:-.04em}
+.pitch>p:not(.cta){font-size:clamp(18px,1.5vw,20px);max-width:27em;margin-top:28px;color:#CFC8BF}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:34px;color:var(--mist)}
+.btn{background:var(--moon);color:var(--night);font-weight:600;text-decoration:none;border-radius:99px;padding:15px 28px}
+.btn:hover{background:#fff}
+
+.demo{position:relative;display:grid;justify-items:center;padding-top:20px;scroll-margin-top:12px}
+/* The brand's half disc. Its flat edge is the horizon where night meets paper. */
+.disc{background:var(--paper);aspect-ratio:2;border-radius:9999px 9999px 0 0}
+.demo .disc{position:absolute;left:50%;bottom:0;width:min(860px,72vw);transform:translateX(-50%)}
+.phone{position:relative;width:292px;height:612px;border-radius:52px;padding:9px;background:#26221E;transform-origin:50% 100%;transition:transform .9s cubic-bezier(.4,0,.2,1);
+  box-shadow:0 0 0 1.5px #4A433C,0 40px 60px -28px #1f1b1690}
+.island{position:absolute;z-index:3;top:20px;left:50%;width:84px;height:24px;margin-left:-42px;border-radius:20px;background:#000}
+.scr{height:100%;border-radius:43px;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;padding:16px 20px 26px;animation:in .45s ease-out}
+.bar{align-self:flex-start;font-weight:600;font-size:14px;padding-left:12px;line-height:20px}
+@keyframes in{from{opacity:0}}
+.shield{background:var(--night);color:var(--moon);font-family:-apple-system,system-ui,"Segoe UI",Roboto,sans-serif}
+.words{margin:auto 0;padding-bottom:20px}
+.words svg{width:50px;fill:var(--moon);margin-bottom:26px}
+.words h2{font-size:22px;line-height:1.25;letter-spacing:-.01em}
+.words p{color:var(--mist);font-size:15.5px;line-height:1.4;margin-top:12px;font-weight:400}
+.fill,.pill{width:100%;min-height:48px;border-radius:24px;font-weight:600;font-size:16px;flex:none}
+.shield .fill{background:var(--glow);color:var(--night)}
+.pill{background:#8E8E93;color:var(--night);font-weight:500;margin-top:9px}
+.fill:hover,.pill:hover{filter:brightness(1.08)}
+.reach{background:var(--paper);color:var(--ink)}
+.ctx{font-size:13px;line-height:1.4;color:var(--muted)}
+.reach .bar+.ctx{margin-top:22px}
+.line{font:400 31px/1.16 var(--serif);letter-spacing:-.02em;margin:auto 0}
+.hold{flex:none;width:80px;height:80px;border-radius:50%;border:2px solid var(--muted);overflow:hidden;padding:0;margin-bottom:9px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.hold i{display:block;height:100%;width:0;background:var(--muted)}
+.hold.on i{width:100%;transition:width 3s linear}
+.reach .fill{background:var(--blue);color:#fff;margin:24px 0 10px}
+.feed{background:#fff}
+.feed div:last-child{width:100%;padding-top:26px;display:grid;gap:11px}
+.feed b{height:150px;border-radius:12px;background:#E3E1DE}.feed i{height:11px;border-radius:6px;background:#ECEAE7}.feed i+i{width:60%;margin-bottom:12px}
+.off{background:#050403}
+/* Put it down: the phone goes dark, then lies back on the table. */
+.phone.flat{transform:perspective(1300px) rotateX(74deg)}
+.say{position:relative;color:var(--muted);font-size:15px;text-align:center;padding:20px 0 26px;min-height:92px;max-width:330px;text-wrap:balance}
+.say button{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:4px}
+
+/* Paper: the point */
+.reachfor{padding:clamp(56px,8vw,110px) 0 clamp(70px,9vw,130px)}
+.big{font:400 clamp(40px,6.6vw,84px)/1.03 var(--serif);letter-spacing:-.03em;text-wrap:balance}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 56px;margin-top:clamp(28px,4vw,56px)}
+.cols p{font:400 20px/1.55 var(--serif);max-width:27em}
+
+.how{background:var(--card);padding:clamp(64px,8vw,112px) 0}
+.lede{color:var(--muted);font-size:19px;margin-top:14px}
+.day{margin-top:clamp(32px,4vw,52px)}
+/* Each window is a small sunrise on the day's horizon, centered on its hour. */
+.track{position:relative;height:clamp(40px,7.4vw,86px);border-bottom:2px solid var(--ink)}
+.track i{position:absolute;bottom:0;width:11.5%;transform:translateX(-50%)}
+.track svg{display:block;width:100%;overflow:visible;fill:#EAE2D5;transition:fill .25s}
+.track .on svg{fill:var(--ink)}
+.track [data-w=morning]{left:9.4%}.track [data-w=after]{left:59.4%}.track [data-w=dinner]{left:71.9%}.track [data-w=bed]{left:84.4%}
+.hours{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);padding-top:8px}
+.picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}
+.picks button{text-align:left;border:1.5px solid var(--rule);border-radius:14px;padding:14px 18px;color:var(--muted);font-size:16px;transition:background .2s,color .2s}
+.picks b{display:block;font-weight:600;font-size:18px;color:var(--ink)}
+.picks button:hover{border-color:var(--muted)}
+.picks [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#CFC8BF}.picks [aria-pressed=true] b{color:var(--moon)}
+.sum{font:400 clamp(21px,2.3vw,27px)/1.35 var(--serif);margin-top:26px;min-height:1.35em}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:clamp(44px,6vw,80px)}
+.pic{height:216px;border-radius:20px;margin-bottom:22px;display:grid;place-content:center;justify-items:center;gap:20px}
+.apps{background:var(--paper);grid-template-columns:repeat(4,46px);gap:16px}
+.apps i{width:46px;height:46px;border-radius:12px;background:#DDD4C6}
+.apps .on{background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 24'%3E%3Cpath fill='%23F2EFEA' d='M0 24a24 24 0 0 1 48 0z'/%3E%3C/svg%3E") center/22px no-repeat}
+.wall{background:var(--night);color:var(--moon)}.wall svg{width:44px;fill:var(--moon)}.wall b{font-weight:600;font-size:19px;line-height:1.3;width:11.5em;text-align:center}
+.pick{background:var(--paper)}.pick i{width:76px;height:76px;border-radius:50%;border:2px solid var(--muted);background:linear-gradient(90deg,var(--muted) 38%,transparent 0)}
+.pick b{background:var(--blue);color:#fff;font-weight:600;font-size:16px;border-radius:99px;padding:11px 54px}
+.steps h3{font-size:22px;letter-spacing:-.015em}.steps p{margin-top:10px;color:var(--muted)}
+
+/* Morning: the page */
+.read{position:relative;background:var(--blue);color:#fff;padding-top:clamp(64px,8vw,112px);overflow:clip}
+.read .disc{position:absolute;left:0;bottom:0;width:min(600px,46vw);background:#4A74BB;transform:translateX(-8%)}
+.read .wrap{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,6vw,88px);align-items:start}
+.intro{padding-bottom:clamp(20px,8vw,112px)}
+.intro>p{font-size:19px;margin-top:18px;max-width:25em}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.tabs button{border:1.5px solid #ffffff80;border-radius:99px;min-height:46px;padding:0 20px}
+.tabs button:hover{border-color:#fff}
+.tabs [aria-selected=true]{background:#fff;border-color:#fff;color:#2B4F8D;font-weight:600}
+.read :focus-visible{outline-color:#fff}
+.page{background:var(--paper);color:var(--ink);border-radius:28px 28px 0 0;padding:clamp(28px,4vw,52px) clamp(24px,4vw,56px) clamp(44px,5vw,72px);min-height:600px}
+.src{color:var(--muted);font-size:14px}
+.page h3{font:400 clamp(32px,3.6vw,44px)/1.1 var(--serif);letter-spacing:-.02em;margin:18px 0 26px}
+.body{font:400 19px/1.6 var(--serif)}.body p+p{margin-top:1em}
+.today{margin-top:28px;font-weight:600;font-size:18px}.today b{font-weight:500}
+
+.nots{padding:clamp(64px,8vw,112px) 0}
+dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:clamp(28px,4vw,48px)}
+dl div{border-top:1px solid var(--rule);padding:26px 0 38px}
+dt{font:400 clamp(28px,3vw,36px)/1.15 var(--serif);letter-spacing:-.02em}
+dd{color:var(--muted);margin-top:10px;font-size:18px;max-width:27em}dd a{color:var(--blue);display:inline-block;padding-block:12px;margin-block:-12px}
+
+.faq{background:var(--card);padding:clamp(64px,8vw,112px) 0}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px 56px}
+details{border-bottom:1px solid var(--rule)}details:first-child{border-top:1px solid var(--rule)}
+summary{display:flex;justify-content:space-between;gap:20px;font-weight:600;font-size:19px;line-height:1.35;padding:20px 0;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:11px;height:11px;margin:4px 5px 0 0;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}
+[open] summary::after{transform:translateY(5px) rotate(225deg)}
+details p{color:var(--muted);padding-bottom:24px;max-width:36em}
+
+/* Night again: phone face down, sun behind it */
+footer{background:var(--night);color:var(--moon)}
+.set{position:relative;height:clamp(230px,32vw,400px);border-bottom:1.5px solid var(--line);overflow:clip}
+.set .disc{position:absolute;left:50%;bottom:0;height:82%;transform:translateX(-50%);background:var(--moon)}
+.slab{position:absolute;left:50%;bottom:0;width:clamp(150px,18vw,216px);height:clamp(11px,1.3vw,15px);transform:translateX(-50%);border-radius:5px;background:#26221E}
+.slab::before{content:"";position:absolute;left:12%;bottom:100%;width:22%;height:5px;border-radius:3px 3px 0 0;background:#26221E}
+.close{text-align:center;padding-block:clamp(48px,6vw,80px)}
+.close p{margin-top:18px;font-size:19px;color:#CFC8BF}
+.close .btn{display:inline-block;margin-top:10px;color:var(--night)}
+.legal{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;color:var(--mist);font-size:15px;padding-bottom:36px}
+.legal a{display:inline-block;padding:11px 4px;margin-right:26px}.legal a:last-child{margin-right:0}
+
+@media(max-width:860px){
+  .links{display:none}nav{justify-content:space-between;height:68px}
+  .stage{grid-template-columns:minmax(0,1fr);gap:28px}
+  .pitch{padding:26px 0 0}
+  .soon span{display:none}
+  .phone{height:560px}.cta{margin-top:26px}.pitch>p:not(.cta){margin-top:20px}
+  .read .disc{display:none}.pic{height:184px}.legal span+span{margin-left:-4px}
+  .demo .disc{width:max(150vw,620px)}
+  .cols,.steps,dl,.read .wrap,.faq .wrap{grid-template-columns:minmax(0,1fr)}
+  .steps{gap:44px}
+  .picks{grid-template-columns:repeat(2,minmax(0,1fr))}.picks button{padding:13px 14px}
+  .read .wrap{gap:12px}
+  .page{min-height:480px;margin-inline:-8px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}.scr{animation:none}.track svg,.phone,summary::after{transition:none}
+}
