@@ -166,3 +166,13 @@ footer{background:var(--night);color:var(--moon)}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}.scr{animation:none}.track svg,.phone,summary::after{transition:none}
 }
+
+/* Links to the guides, on the homepage and at the end of each guide */
+.more{padding:clamp(64px,8vw,112px) 0}
+.nots+.more{padding-top:0}
+.cards{list-style:none;padding:0;margin-top:clamp(28px,4vw,48px)}
+.cards a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:6px 56px;align-items:baseline;padding:22px 0;border-top:1px solid var(--rule);text-decoration:none;color:var(--muted);font-size:18px}
+.cards li:last-child a{border-bottom:1px solid var(--rule)}
+.cards b{font-weight:600;font-size:clamp(20px,2vw,24px);line-height:1.25;letter-spacing:-.015em;color:var(--ink)}
+.cards a:hover b{color:var(--blue)}
+@media(max-width:860px){.cards a{grid-template-columns:minmax(0,1fr)}}
