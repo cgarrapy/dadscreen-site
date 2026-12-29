@@ -29,14 +29,14 @@
       <svg viewBox="0 0 48 24" aria-hidden="true"><path d="M0 24a24 24 0 0 1 48 0z"/></svg>dadscreen
     </a>
     <div class="links"><a href="#how">How it works</a><a href="#readings">Readings</a><a href="#guides">Guides</a><a href="#questions">Questions</a></div>
-    <span class="soon">Coming soon<span> to iPhone</span></span>
+    <a class="soon" href="#notify">Tell me when it’s out</a>
   </nav>
 
   <div class="wrap stage">
     <div class="pitch">
       <h1>A pause, not a lock.</h1>
       <p>dadscreen is an app blocker for dads who want to put the phone down around their kids. Pick the part of the day you want back. When you open a distracting app then, you get a few good words and a choice.</p>
-      <p class="cta"><a class="btn" href="#try">Try the pause</a></p>
+      <p class="cta"><a class="btn" href="#try">Try the pause</a> <a class="tell" href="#notify">Tell me when it’s out</a></p>
     </div>
 
     <div class="demo" id="try">
@@ -72,7 +72,7 @@
 
         <section class="scr off" aria-label="Phone is down" hidden></section>
       </div>
-      <p class="say"><span id="say" aria-live="polite">You just opened an app at bedtime. Go ahead, tap one.</span> <button id="again" type="button" hidden>Reach again</button></p>
+      <p class="say"><span id="say" aria-live="polite">You just opened an app at bedtime. Go ahead, tap one.</span> <button id="again" type="button" hidden>Reach again</button> <a id="tell" href="#notify" hidden>Tell me when it’s out</a></p>
     </div>
   </div>
 </header>
@@ -164,7 +164,7 @@
       <details><summary>How does it compare to Opal, one sec or Brick?</summary><p>It’s gentler than Brick, has fewer charts than Opal, and gives you something to read where one sec gives you a breath. We wrote <a href="app-blockers-for-dads">a fair comparison</a>, including when to pick one of theirs.</p></details>
       <details><summary>Can dadscreen see which apps I pick?</summary><p>No. Apple gives the app a coded token for each one, not its name. We know you picked something. We don’t know what.</p></details>
       <details><summary>What will it cost?</summary><p>$39.99 a year, after a 3-day free trial. Cancel anytime in your iPhone’s settings.</p></details>
-      <details><summary>When can I get it?</summary><p>Soon. It’s being tested now, and it will be on the App Store for iPhone.</p></details>
+      <details><summary>When can I get it?</summary><p>Soon. It’s being tested now, and it will be on the App Store for iPhone. <a href="#notify">Leave your email</a> and we’ll tell you when it’s out.</p></details>
     </div>
   </div>
 </section>
@@ -174,8 +174,18 @@
   <div class="set" aria-hidden="true"><div class="disc"></div><div class="slab"></div></div>
   <div class="wrap close">
     <h2>It’ll still be there at eight.</h2>
-    <p>Coming soon to iPhone.</p>
-    <p><a class="btn" href="#try">Try the pause again</a></p>
+    <p id="why">dadscreen is coming soon to iPhone. Leave your email and we’ll tell you when it’s out.</p>
+    <!-- A plain form: nothing is loaded from Buttondown, and nothing is sent, until someone presses the button. -->
+    <form class="notify" id="notify" method="post" action="https://buttondown.com/api/emails/embed-subscribe/dadscreen">
+      <input type="hidden" name="embed" value="1">
+      <div class="row">
+        <label for="email" class="vh">Your email</label>
+        <input id="email" type="email" name="email" placeholder="Your email" autocomplete="email" autocapitalize="off" spellcheck="false" required aria-describedby="why fine">
+        <button class="btn" type="submit">Tell me</button>
+      </div>
+      <label class="early"><input type="checkbox" name="tag" value="early-tester"> I’d try an early version</label>
+      <p class="fine" id="fine">One email when it’s out, and maybe one about testing if you tick the box. No newsletter. <a href="privacy#email">Privacy</a></p>
+    </form>
   </div>
   <div class="wrap legal">
     <span>dadscreen is an independent app built by one person.</span>

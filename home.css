@@ -28,7 +28,8 @@ nav{display:flex;align-items:center;gap:32px;height:76px}
 .brand svg{width:26px;fill:currentColor}
 .links{display:flex;gap:28px;margin-left:auto}
 .links a{text-decoration:none;color:var(--mist);padding:12px 0}.links a:hover{color:var(--moon)}
-.soon{color:var(--moon);border:1px solid var(--line);border-radius:99px;padding:7px 16px;font-size:15px;white-space:nowrap}
+.soon{color:var(--moon);border:1px solid var(--line);border-radius:99px;padding:7px 16px;font-size:15px;white-space:nowrap;text-decoration:none}
+a.soon{display:flex;align-items:center;min-height:44px}a.soon:hover{border-color:var(--mist)}
 .stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 .pitch{position:relative;z-index:1;padding-bottom:110px}
 h1{font-size:clamp(50px,7.1vw,96px);line-height:.96;letter-spacing:-.04em}
@@ -36,6 +37,7 @@ h1{font-size:clamp(50px,7.1vw,96px);line-height:.96;letter-spacing:-.04em}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:34px;color:var(--mist)}
 .btn{background:var(--moon);color:var(--night);font-weight:600;text-decoration:none;border-radius:99px;padding:15px 28px}
 .btn:hover{background:#fff}
+.tell{color:#CFC8BF;font-size:16px;padding:10px 0}.tell:hover{color:var(--moon)}
 
 .demo{position:relative;display:grid;justify-items:center;padding-top:20px;scroll-margin-top:12px}
 /* The brand's half disc. Its flat edge is the horizon where night meets paper. */
@@ -71,7 +73,8 @@ h1{font-size:clamp(50px,7.1vw,96px);line-height:.96;letter-spacing:-.04em}
 /* Put it down: the phone goes dark, then lies back on the table. */
 .phone.flat{transform:perspective(1300px) rotateX(74deg)}
 .say{position:relative;color:var(--muted);font-size:15px;text-align:center;padding:20px 0 26px;min-height:92px;max-width:330px;text-wrap:balance}
-.say button{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:4px}
+.say button,.say a{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:4px}
+.say a{display:inline-block}
 
 /* Paper: the point */
 .reachfor{padding:clamp(56px,8vw,110px) 0 clamp(70px,9vw,130px)}
@@ -145,7 +148,16 @@ footer{background:var(--night);color:var(--moon)}
 .slab::before{content:"";position:absolute;left:12%;bottom:100%;width:22%;height:5px;border-radius:3px 3px 0 0;background:#26221E}
 .close{text-align:center;padding-block:clamp(48px,6vw,80px)}
 .close p{margin-top:18px;font-size:19px;color:#CFC8BF}
-.close .btn{display:inline-block;margin-top:10px;color:var(--night)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.notify{max-width:480px;margin:32px auto 0;scroll-margin-top:40vh}
+.row{display:flex;gap:8px;background:var(--night2);border:1.5px solid #7A7067;border-radius:99px;padding:5px}
+.row:focus-within{border-color:var(--glow)}
+.row input{flex:1;font:inherit;color:var(--moon);background:none;border:0;padding:0 8px 0 20px;min-height:48px;outline:0}
+.row input::placeholder{color:var(--mist);opacity:1}
+.row .btn{flex:none;padding:0 26px;min-height:48px;color:var(--night)}
+.early{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:12px;color:#CFC8BF;cursor:pointer}
+.early input{width:20px;height:20px;accent-color:var(--glow)}
+.close .fine{font-size:15px;color:var(--mist);margin-top:6px}
 .legal{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;color:var(--mist);font-size:15px;padding-bottom:36px}
 .legal a{display:inline-block;padding:11px 4px;margin-right:26px}.legal a:last-child{margin-right:0}
 

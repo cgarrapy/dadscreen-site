@@ -42,5 +42,6 @@ tbody th{font-weight:600;white-space:nowrap}
 .pitchbox svg{width:52px;fill:currentColor;margin-bottom:20px}
 .pitchbox p{color:#CFC8BF;font-size:19px;max-width:32em;margin:18px auto 30px}
 .pitchbox .btn{display:inline-block}
+.pitchbox .after{margin:14px auto 0;font-size:17px}.after a{display:inline-block;padding:10px}
 .guide~.pitchbox~.more{background:var(--paper)}
 footer .legal:first-child{padding-top:28px}

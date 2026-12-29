@@ -1,4 +1,4 @@
-// The homepage's three small interactions. Nothing is stored or sent anywhere.
+// The homepage's three small interactions. Nothing here is stored or sent anywhere.
 {
   const $ = (id) => document.getElementById(id);
 
@@ -15,6 +15,7 @@
     phone.classList.toggle('flat', name === 'off');
     $('say').textContent = say[name];
     $('again').hidden = name === 'shield' || name === 'reach';
+    $('tell').hidden = name !== 'off';
   };
   $('open').addEventListener('click', () => show('reach'));
   $('nah').addEventListener('click', () => show('off'));
